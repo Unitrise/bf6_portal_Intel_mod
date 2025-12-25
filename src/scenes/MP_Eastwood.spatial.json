@@ -1,0 +1,2007 @@
+{
+    "Portal_Dynamic": [
+        {
+            "name": "TEAM_1_HQ",
+            "AltTeam": "TeamNeutral",
+            "HQEnabled": true,
+            "ObjId": 1,
+            "InfantrySpawns": [
+                "TEAM_1_HQ/SpawnPoint_1_1",
+                "TEAM_1_HQ/SpawnPoint_1_2",
+                "TEAM_1_HQ/SpawnPoint_1_3",
+                "TEAM_1_HQ/SpawnPoint_1_4"
+            ],
+            "HQArea": "TEAM_1_HQ/HQ_Team1",
+            "type": "HQ_PlayerSpawner",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 262.719,
+                "y": 232.401,
+                "z": 4.2748
+            },
+            "id": "TEAM_1_HQ",
+            "linked": [
+                "HQArea",
+                "InfantrySpawns"
+            ]
+        },
+        {
+            "name": "HQ_Team1",
+            "type": "PolygonVolume",
+            "id": "TEAM_1_HQ/HQ_Team1",
+            "height": 0,
+            "points": [
+                {
+                    "x": 267.719,
+                    "y": 234.901,
+                    "z": 9.2748
+                },
+                {
+                    "x": 267.719,
+                    "y": 234.901,
+                    "z": -0.7252
+                },
+                {
+                    "x": 257.719,
+                    "y": 234.901,
+                    "z": -0.7252
+                },
+                {
+                    "x": 257.719,
+                    "y": 234.901,
+                    "z": 9.2748
+                }
+            ]
+        },
+        {
+            "name": "SpawnPoint_1_1",
+            "type": "SpawnPoint",
+            "right": {
+                "x": 0.999884,
+                "y": 0,
+                "z": 0.0152535
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.0152535,
+                "y": 0,
+                "z": 0.999884
+            },
+            "position": {
+                "x": 262.719,
+                "y": 232.401,
+                "z": 1.2748
+            },
+            "id": "TEAM_1_HQ/SpawnPoint_1_1"
+        },
+        {
+            "name": "SpawnPoint_1_2",
+            "type": "SpawnPoint",
+            "right": {
+                "x": -0.9995,
+                "y": 0,
+                "z": 0.0316198
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.0316198,
+                "y": 0,
+                "z": -0.9995
+            },
+            "position": {
+                "x": 265.719,
+                "y": 232.401,
+                "z": 4.2748
+            },
+            "id": "TEAM_1_HQ/SpawnPoint_1_2"
+        },
+        {
+            "name": "SpawnPoint_1_3",
+            "type": "SpawnPoint",
+            "right": {
+                "x": -0.0428871,
+                "y": 0,
+                "z": -0.99908
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0.99908,
+                "y": 0,
+                "z": -0.0428871
+            },
+            "position": {
+                "x": 259.719,
+                "y": 232.401,
+                "z": 4.2748
+            },
+            "id": "TEAM_1_HQ/SpawnPoint_1_3"
+        },
+        {
+            "name": "SpawnPoint_1_4",
+            "type": "SpawnPoint",
+            "right": {
+                "x": 0.0841819,
+                "y": 0,
+                "z": 0.99645
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.99645,
+                "y": 0,
+                "z": 0.0841819
+            },
+            "position": {
+                "x": 262.719,
+                "y": 232.401,
+                "z": 7.2748
+            },
+            "id": "TEAM_1_HQ/SpawnPoint_1_4"
+        },
+        {
+            "name": "TEAM_2_HQ",
+            "Team": "Team2",
+            "AltTeam": "TeamNeutral",
+            "ObjId": 2,
+            "InfantrySpawns": [
+                "TEAM_2_HQ/SpawnPoint_2_1",
+                "TEAM_2_HQ/SpawnPoint_2_2",
+                "TEAM_2_HQ/SpawnPoint_2_3",
+                "TEAM_2_HQ/SpawnPoint_2_4"
+            ],
+            "HQArea": "TEAM_2_HQ/HQ_Team2",
+            "type": "HQ_PlayerSpawner",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": -95.1551,
+                "y": 231.135,
+                "z": -28.3414
+            },
+            "id": "TEAM_2_HQ",
+            "linked": [
+                "HQArea",
+                "InfantrySpawns"
+            ]
+        },
+        {
+            "name": "HQ_Team2",
+            "type": "PolygonVolume",
+            "id": "TEAM_2_HQ/HQ_Team2",
+            "height": 0,
+            "points": [
+                {
+                    "x": -90.1551,
+                    "y": 233.635,
+                    "z": -23.3414
+                },
+                {
+                    "x": -90.1551,
+                    "y": 233.635,
+                    "z": -33.3414
+                },
+                {
+                    "x": -100.1551,
+                    "y": 233.635,
+                    "z": -33.3414
+                },
+                {
+                    "x": -100.1551,
+                    "y": 233.635,
+                    "z": -23.3414
+                }
+            ]
+        },
+        {
+            "name": "SpawnPoint_2_1",
+            "type": "SpawnPoint",
+            "right": {
+                "x": 0.87795,
+                "y": 0,
+                "z": 0.478754
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.478754,
+                "y": 0,
+                "z": 0.87795
+            },
+            "position": {
+                "x": -95.1551,
+                "y": 231.135,
+                "z": -31.3414
+            },
+            "id": "TEAM_2_HQ/SpawnPoint_2_1"
+        },
+        {
+            "name": "SpawnPoint_2_2",
+            "type": "SpawnPoint",
+            "right": {
+                "x": -0.997604,
+                "y": 0,
+                "z": -0.0691822
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0.0691822,
+                "y": 0,
+                "z": -0.997604
+            },
+            "position": {
+                "x": -92.1551,
+                "y": 231.135,
+                "z": -28.3414
+            },
+            "id": "TEAM_2_HQ/SpawnPoint_2_2"
+        },
+        {
+            "name": "SpawnPoint_2_3",
+            "type": "SpawnPoint",
+            "right": {
+                "x": 0.162758,
+                "y": 0,
+                "z": -0.986666
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0.986666,
+                "y": 0,
+                "z": 0.162758
+            },
+            "position": {
+                "x": -98.1551,
+                "y": 231.135,
+                "z": -28.3414
+            },
+            "id": "TEAM_2_HQ/SpawnPoint_2_3"
+        },
+        {
+            "name": "SpawnPoint_2_4",
+            "type": "SpawnPoint",
+            "right": {
+                "x": -0.165771,
+                "y": 0,
+                "z": 0.986164
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": -0.986164,
+                "y": 0,
+                "z": -0.165771
+            },
+            "position": {
+                "x": -95.1551,
+                "y": 231.135,
+                "z": -25.3414
+            },
+            "id": "TEAM_2_HQ/SpawnPoint_2_4"
+        },
+        {
+            "name": "CombatArea",
+            "CombatVolume": "CombatArea/CombatVolume",
+            "type": "CombatArea",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": -85.6095,
+                "y": 183.602,
+                "z": 253.579
+            },
+            "id": "CombatArea",
+            "linked": [
+                "CombatVolume"
+            ]
+        },
+        {
+            "name": "CombatVolume",
+            "type": "PolygonVolume",
+            "id": "CombatArea/CombatVolume",
+            "height": 100,
+            "points": [
+                {
+                    "x": -395.7705,
+                    "y": 267.983,
+                    "z": -157.347
+                },
+                {
+                    "x": -420.6165,
+                    "y": 267.983,
+                    "z": -151.751
+                },
+                {
+                    "x": -434.2715,
+                    "y": 267.983,
+                    "z": -140.111
+                },
+                {
+                    "x": -434.0475,
+                    "y": 267.983,
+                    "z": -117.727
+                },
+                {
+                    "x": -439.1765,
+                    "y": 267.983,
+                    "z": -72.655
+                },
+                {
+                    "x": -431.3415,
+                    "y": 267.983,
+                    "z": -13.113
+                },
+                {
+                    "x": -394.8555,
+                    "y": 267.983,
+                    "z": 6.362
+                },
+                {
+                    "x": -395.1985,
+                    "y": 267.983,
+                    "z": 84.782
+                },
+                {
+                    "x": -360.4165,
+                    "y": 267.983,
+                    "z": 123.0315
+                },
+                {
+                    "x": -306.5075,
+                    "y": 267.983,
+                    "z": 169.7135
+                },
+                {
+                    "x": -276.4665,
+                    "y": 267.983,
+                    "z": 179.542
+                },
+                {
+                    "x": -255.1655,
+                    "y": 267.983,
+                    "z": 202.9117
+                },
+                {
+                    "x": -235.0195,
+                    "y": 267.983,
+                    "z": 216.3644
+                },
+                {
+                    "x": -208.2465,
+                    "y": 267.983,
+                    "z": 254.189
+                },
+                {
+                    "x": -185.6785,
+                    "y": 267.983,
+                    "z": 327.409
+                },
+                {
+                    "x": -110.8835,
+                    "y": 267.983,
+                    "z": 372.769
+                },
+                {
+                    "x": -8.1011,
+                    "y": 267.983,
+                    "z": 368.426
+                },
+                {
+                    "x": 82.618,
+                    "y": 267.983,
+                    "z": 323.549
+                },
+                {
+                    "x": 151.3565,
+                    "y": 267.983,
+                    "z": 277.939
+                },
+                {
+                    "x": 188.2965,
+                    "y": 267.983,
+                    "z": 242.229
+                },
+                {
+                    "x": 266.5755,
+                    "y": 267.983,
+                    "z": 126.9944
+                },
+                {
+                    "x": 396.0835,
+                    "y": 267.983,
+                    "z": 30.533
+                },
+                {
+                    "x": 352.0475,
+                    "y": 267.983,
+                    "z": -129.919
+                },
+                {
+                    "x": 299.2175,
+                    "y": 267.983,
+                    "z": -195.155
+                },
+                {
+                    "x": 285.7945,
+                    "y": 267.983,
+                    "z": -269.192
+                },
+                {
+                    "x": 216.5435,
+                    "y": 267.983,
+                    "z": -300.61
+                },
+                {
+                    "x": 149.5455,
+                    "y": 267.983,
+                    "z": -247.641
+                },
+                {
+                    "x": 116.539,
+                    "y": 267.983,
+                    "z": -216.342
+                },
+                {
+                    "x": -65.6815,
+                    "y": 267.983,
+                    "z": -158.818
+                },
+                {
+                    "x": -127.1975,
+                    "y": 267.983,
+                    "z": -173.455
+                },
+                {
+                    "x": -179.7805,
+                    "y": 267.983,
+                    "z": -189.575
+                },
+                {
+                    "x": -264.8235,
+                    "y": 267.983,
+                    "z": -212.188
+                },
+                {
+                    "x": -329.5135,
+                    "y": 267.983,
+                    "z": -200.996
+                },
+                {
+                    "x": -357.0455,
+                    "y": 267.983,
+                    "z": -174.583
+                }
+            ]
+        },
+        {
+            "name": "DeployCam",
+            "type": "DeployCam",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 0.101056,
+                "z": -0.994881
+            },
+            "front": {
+                "x": 0,
+                "y": 0.994881,
+                "z": 0.101056
+            },
+            "position": {
+                "x": -114.262,
+                "y": 504.195,
+                "z": 56.3131
+            },
+            "id": "Camera3D/DeployCam"
+        },
+        {
+            "name": "ai_guard_01",
+            "type": "AI_Spawner",
+            "AlternateSpawns": [
+                "TEAM_2_HQ/SpawnPoint_2_1",
+                "TEAM_2_HQ/SpawnPoint_2_2",
+                "TEAM_2_HQ/SpawnPoint_2_3",
+                "TEAM_2_HQ/SpawnPoint_2_4"
+            ],
+            "metadata/_custom_type_script": "uid://buyfo07mj156n",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 0,
+                "y": 233.523,
+                "z": -6.564
+            },
+            "id": "Ai_Spawner/ai_guard_01",
+            "linked": [
+                "AlternateSpawns"
+            ]
+        },
+        {
+            "name": "ai_guard_11",
+            "type": "AI_Spawner",
+            "metadata/_custom_type_script": "uid://buyfo07mj156n",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 104.202,
+                "y": 226.909,
+                "z": 4.434
+            },
+            "id": "Ai_Spawner/ai_guard_11"
+        },
+        {
+            "name": "ai_guard_12",
+            "type": "AI_Spawner",
+            "metadata/_custom_type_script": "uid://buyfo07mj156n",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 75.3671,
+                "y": 227.271,
+                "z": 103.2176
+            },
+            "id": "Ai_Spawner/ai_guard_12"
+        },
+        {
+            "name": "ai_guard_16",
+            "type": "AI_Spawner",
+            "metadata/_custom_type_script": "uid://buyfo07mj156n",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 137.352,
+                "y": 224.626,
+                "z": 226.5685
+            },
+            "id": "Ai_Spawner/ai_guard_16"
+        },
+        {
+            "name": "ai_guard_17",
+            "type": "AI_Spawner",
+            "metadata/_custom_type_script": "uid://buyfo07mj156n",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 97.7669,
+                "y": 235.404,
+                "z": 226.5685
+            },
+            "id": "Ai_Spawner/ai_guard_17"
+        },
+        {
+            "name": "ai_guard_13",
+            "type": "AI_Spawner",
+            "metadata/_custom_type_script": "uid://buyfo07mj156n",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 96.1747,
+                "y": 233.752,
+                "z": 165.7201
+            },
+            "id": "Ai_Spawner/ai_guard_13"
+        },
+        {
+            "name": "ai_guard_14",
+            "type": "AI_Spawner",
+            "metadata/_custom_type_script": "uid://buyfo07mj156n",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 282.726,
+                "y": 232.945,
+                "z": 12.87
+            },
+            "id": "Ai_Spawner/ai_guard_14"
+        },
+        {
+            "name": "ai_guard_15",
+            "type": "AI_Spawner",
+            "metadata/_custom_type_script": "uid://buyfo07mj156n",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 161.037,
+                "y": 226.105,
+                "z": 165.7201
+            },
+            "id": "Ai_Spawner/ai_guard_15"
+        },
+        {
+            "name": "ai_guard_02",
+            "type": "AI_Spawner",
+            "metadata/_custom_type_script": "uid://buyfo07mj156n",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 0,
+                "y": 233.523,
+                "z": 8.332
+            },
+            "id": "Ai_Spawner/ai_guard_02"
+        },
+        {
+            "name": "ai_guard_21",
+            "type": "AI_Spawner",
+            "metadata/_custom_type_script": "uid://buyfo07mj156n",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 188.798,
+                "y": 238.061,
+                "z": -142.874
+            },
+            "id": "Ai_Spawner/ai_guard_21"
+        },
+        {
+            "name": "ai_guard_22",
+            "type": "AI_Spawner",
+            "metadata/_custom_type_script": "uid://buyfo07mj156n",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 173.643,
+                "y": 241.045,
+                "z": -186.882
+            },
+            "id": "Ai_Spawner/ai_guard_22"
+        },
+        {
+            "name": "ai_guard_03",
+            "type": "AI_Spawner",
+            "metadata/_custom_type_script": "uid://buyfo07mj156n",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 10.4749,
+                "y": 232.164,
+                "z": 66.0233
+            },
+            "id": "Ai_Spawner/ai_guard_03"
+        },
+        {
+            "name": "ai_guard_04",
+            "type": "AI_Spawner",
+            "metadata/_custom_type_script": "uid://buyfo07mj156n",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": -90.7828,
+                "y": 234.807,
+                "z": 175.6542
+            },
+            "id": "Ai_Spawner/ai_guard_04"
+        },
+        {
+            "name": "ai_guard_05",
+            "type": "AI_Spawner",
+            "metadata/_custom_type_script": "uid://buyfo07mj156n",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": -10.6626,
+                "y": 235.843,
+                "z": 66.4748
+            },
+            "id": "Ai_Spawner/ai_guard_05"
+        },
+        {
+            "name": "ai_guard_06",
+            "type": "AI_Spawner",
+            "metadata/_custom_type_script": "uid://buyfo07mj156n",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": -92.6779,
+                "y": 236.655,
+                "z": 35.34
+            },
+            "id": "Ai_Spawner/ai_guard_06"
+        },
+        {
+            "name": "ai_guard_08",
+            "type": "AI_Spawner",
+            "metadata/_custom_type_script": "uid://buyfo07mj156n",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": -84.4254,
+                "y": 232.736,
+                "z": 24.215
+            },
+            "id": "Ai_Spawner/ai_guard_08"
+        },
+        {
+            "name": "ai_guard_09",
+            "type": "AI_Spawner",
+            "metadata/_custom_type_script": "uid://buyfo07mj156n",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": -203.195,
+                "y": 234.38,
+                "z": 31.102
+            },
+            "id": "Ai_Spawner/ai_guard_09"
+        },
+        {
+            "name": "ai_guard_10",
+            "type": "AI_Spawner",
+            "metadata/_custom_type_script": "uid://buyfo07mj156n",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 80.9718,
+                "y": 235.578,
+                "z": 9.003
+            },
+            "id": "Ai_Spawner/ai_guard_10"
+        },
+        {
+            "name": "ai_guard_18",
+            "type": "AI_Spawner",
+            "metadata/_custom_type_script": "uid://buyfo07mj156n",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": -317.193,
+                "y": 230.011,
+                "z": 35.849
+            },
+            "id": "Ai_Spawner/ai_guard_18"
+        },
+        {
+            "name": "ai_guard_19",
+            "type": "AI_Spawner",
+            "metadata/_custom_type_script": "uid://buyfo07mj156n",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": -341.745,
+                "y": 229.102,
+                "z": 64.8168
+            },
+            "id": "Ai_Spawner/ai_guard_19"
+        },
+        {
+            "name": "ai_guard_20",
+            "type": "AI_Spawner",
+            "metadata/_custom_type_script": "uid://buyfo07mj156n",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 112.475,
+                "y": 230.343,
+                "z": 42.1046
+            },
+            "id": "Ai_Spawner/ai_guard_20"
+        },
+        {
+            "name": "ai_guard_07",
+            "type": "AI_Spawner",
+            "metadata/_custom_type_script": "uid://buyfo07mj156n",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 88.8344,
+                "y": 248.038,
+                "z": -67.651
+            },
+            "id": "Ai_Spawner/ai_guard_07"
+        },
+        {
+            "name": "intel_01",
+            "type": "InteractPoint",
+            "ObjId": 4001,
+            "metadata/_custom_type_script": "uid://cvu1mpwpfoalr",
+            "metadata/intel_id": "intel_01",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 17.194,
+                "y": 232.134,
+                "z": 90.3942
+            },
+            "id": "Intel_Points/intel_01"
+        },
+        {
+            "name": "Duffelbag_01",
+            "type": "Duffelbag_01",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 17.194,
+                "y": 232.1497166,
+                "z": 90.3942
+            },
+            "id": "Intel_Points/intel_01/Duffelbag_01"
+        },
+        {
+            "name": "WorldIcon_01",
+            "type": "WorldIcon",
+            "ObjId": 491,
+            "IconStringKey": "Intel",
+            "iconImagePicker": "Flag",
+            "metadata/_custom_type_script": "uid://ca8eoi4p66qwe",
+            "metadata/WorldIconNumber": 1,
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 17.194,
+                "y": 232.134,
+                "z": 90.3942
+            },
+            "id": "Intel_Points/intel_01/WorldIcon_01"
+        },
+        {
+            "name": "intel_02",
+            "type": "InteractPoint",
+            "ObjId": 4002,
+            "metadata/_custom_type_script": "uid://cvu1mpwpfoalr",
+            "metadata/intel_id": "intel_02",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": -253.624,
+                "y": 235.035,
+                "z": 76.0505
+            },
+            "id": "Intel_Points/intel_02"
+        },
+        {
+            "name": "Duffelbag_02",
+            "type": "Duffelbag_01",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": -253.624,
+                "y": 234.613247,
+                "z": 76.0505
+            },
+            "id": "Intel_Points/intel_02/Duffelbag_02"
+        },
+        {
+            "name": "WorldIcon_02",
+            "type": "WorldIcon",
+            "ObjId": 491,
+            "IconStringKey": "Intel",
+            "iconImagePicker": "Flag",
+            "metadata/_custom_type_script": "uid://ca8eoi4p66qwe",
+            "metadata/WorldIconNumber": 2,
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 17.194,
+                "y": 232.134,
+                "z": 90.3942
+            },
+            "id": "Intel_Points/intel_02/WorldIcon_02"
+        },
+        {
+            "name": "intel_03",
+            "type": "InteractPoint",
+            "ObjId": 4003,
+            "metadata/_custom_type_script": "uid://cvu1mpwpfoalr",
+            "metadata/intel_id": "intel_03",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": -236.905,
+                "y": 232.739,
+                "z": -6.611
+            },
+            "id": "Intel_Points/intel_03"
+        },
+        {
+            "name": "Duffelbag_03",
+            "type": "Duffelbag_01",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": -236.905,
+                "y": 231.880068,
+                "z": -6.611
+            },
+            "id": "Intel_Points/intel_03/Duffelbag_03"
+        },
+        {
+            "name": "WorldIcon3",
+            "type": "WorldIcon",
+            "ObjId": 493,
+            "iconImagePicker": "Flag",
+            "metadata/_custom_type_script": "uid://ca8eoi4p66qwe",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 17.194,
+                "y": 232.134004,
+                "z": 90.3942
+            },
+            "id": "Intel_Points/intel_03/WorldIcon3"
+        },
+        {
+            "name": "WorldIcon_03",
+            "type": "WorldIcon",
+            "ObjId": 491,
+            "IconStringKey": "Intel",
+            "iconImagePicker": "Flag",
+            "metadata/_custom_type_script": "uid://ca8eoi4p66qwe",
+            "metadata/WorldIconNumber": 3,
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 17.194,
+                "y": 232.134004,
+                "z": 90.3942
+            },
+            "id": "Intel_Points/intel_03/WorldIcon_03"
+        },
+        {
+            "name": "intel_04",
+            "type": "InteractPoint",
+            "ObjId": 4004,
+            "metadata/_custom_type_script": "uid://cvu1mpwpfoalr",
+            "metadata/intel_id": "intel_04",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 29.601,
+                "y": 234.826,
+                "z": 2.439
+            },
+            "id": "Intel_Points/intel_04"
+        },
+        {
+            "name": "Duffelbag_04",
+            "type": "Duffelbag_01",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 29.601,
+                "y": 234.4156,
+                "z": 2.439
+            },
+            "id": "Intel_Points/intel_04/Duffelbag_04"
+        },
+        {
+            "name": "WorldIcon_04",
+            "type": "WorldIcon",
+            "ObjId": 491,
+            "IconStringKey": "Intel",
+            "iconImagePicker": "Flag",
+            "metadata/_custom_type_script": "uid://ca8eoi4p66qwe",
+            "metadata/WorldIconNumber": 4,
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 17.194,
+                "y": 232.13401,
+                "z": 90.3942
+            },
+            "id": "Intel_Points/intel_04/WorldIcon_04"
+        },
+        {
+            "name": "intel_05",
+            "type": "InteractPoint",
+            "ObjId": 4005,
+            "metadata/_custom_type_script": "uid://cvu1mpwpfoalr",
+            "metadata/intel_id": "intel_05",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 67.361,
+                "y": 229.121,
+                "z": 90.8339
+            },
+            "id": "Intel_Points/intel_05"
+        },
+        {
+            "name": "Duffelbag_05",
+            "type": "Duffelbag_01",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 67.4036788,
+                "y": 228.912763,
+                "z": 90.8990779
+            },
+            "id": "Intel_Points/intel_05/Duffelbag_05"
+        },
+        {
+            "name": "WorldIcon_05",
+            "type": "WorldIcon",
+            "ObjId": 491,
+            "IconStringKey": "Intel",
+            "iconImagePicker": "Flag",
+            "metadata/_custom_type_script": "uid://ca8eoi4p66qwe",
+            "metadata/WorldIconNumber": 5,
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 17.194,
+                "y": 232.134,
+                "z": 90.394195
+            },
+            "id": "Intel_Points/intel_05/WorldIcon_05"
+        },
+        {
+            "name": "intel_06",
+            "type": "InteractPoint",
+            "ObjId": 4006,
+            "metadata/_custom_type_script": "uid://cvu1mpwpfoalr",
+            "metadata/intel_id": "intel_06",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 191.975,
+                "y": 240.458,
+                "z": -167.843
+            },
+            "id": "Intel_Points/intel_06"
+        },
+        {
+            "name": "Duffelbag_06",
+            "type": "Duffelbag_01",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 190.14824,
+                "y": 240.145454,
+                "z": -167.843
+            },
+            "id": "Intel_Points/intel_06/Duffelbag_06"
+        },
+        {
+            "name": "WorldIcon6",
+            "type": "WorldIcon",
+            "ObjId": 496,
+            "iconImagePicker": "Flag",
+            "metadata/_custom_type_script": "uid://ca8eoi4p66qwe",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 17.194,
+                "y": 232.13401,
+                "z": 90.394
+            },
+            "id": "Intel_Points/intel_06/WorldIcon6"
+        },
+        {
+            "name": "WorldIcon_06",
+            "type": "WorldIcon",
+            "ObjId": 491,
+            "IconStringKey": "Intel",
+            "iconImagePicker": "Flag",
+            "metadata/_custom_type_script": "uid://ca8eoi4p66qwe",
+            "metadata/WorldIconNumber": 6,
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 17.194,
+                "y": 232.13401,
+                "z": 90.394
+            },
+            "id": "Intel_Points/intel_06/WorldIcon_06"
+        },
+        {
+            "name": "intel_07",
+            "type": "InteractPoint",
+            "ObjId": 4007,
+            "metadata/_custom_type_script": "uid://cvu1mpwpfoalr",
+            "metadata/intel_id": "intel_07",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": -135.835,
+                "y": 233.396,
+                "z": 101.0713
+            },
+            "id": "Intel_Points/intel_07"
+        },
+        {
+            "name": "Duffelbag_07",
+            "type": "Duffelbag_01",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": -135.835,
+                "y": 233.065708,
+                "z": 101.0713
+            },
+            "id": "Intel_Points/intel_07/Duffelbag_07"
+        },
+        {
+            "name": "WorldIcon_07",
+            "type": "WorldIcon",
+            "ObjId": 491,
+            "IconStringKey": "Intel",
+            "iconImagePicker": "Flag",
+            "metadata/_custom_type_script": "uid://ca8eoi4p66qwe",
+            "metadata/WorldIconNumber": 7,
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 17.194,
+                "y": 232.13401,
+                "z": 90.3942
+            },
+            "id": "Intel_Points/intel_07/WorldIcon_07"
+        },
+        {
+            "name": "intel_08",
+            "type": "InteractPoint",
+            "ObjId": 4008,
+            "metadata/_custom_type_script": "uid://cvu1mpwpfoalr",
+            "metadata/intel_id": "intel_08",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": -90.9552,
+                "y": 238.977,
+                "z": 221.2499
+            },
+            "id": "Intel_Points/intel_08"
+        },
+        {
+            "name": "Duffelbag_08",
+            "type": "Duffelbag_01",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": -90.9552,
+                "y": 238.212123,
+                "z": 221.2499
+            },
+            "id": "Intel_Points/intel_08/Duffelbag_08"
+        },
+        {
+            "name": "WorldIcon_08",
+            "type": "WorldIcon",
+            "ObjId": 491,
+            "IconStringKey": "Intel",
+            "iconImagePicker": "Flag",
+            "metadata/_custom_type_script": "uid://ca8eoi4p66qwe",
+            "metadata/WorldIconNumber": 8,
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 17.1938,
+                "y": 232.13401,
+                "z": 90.3939
+            },
+            "id": "Intel_Points/intel_08/WorldIcon_08"
+        },
+        {
+            "name": "intel_09",
+            "type": "InteractPoint",
+            "ObjId": 4009,
+            "metadata/_custom_type_script": "uid://cvu1mpwpfoalr",
+            "metadata/intel_id": "intel_09",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": -156.187,
+                "y": 233.357,
+                "z": 93.1846
+            },
+            "id": "Intel_Points/intel_09"
+        },
+        {
+            "name": "Duffelbag_09",
+            "type": "Duffelbag_01",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": -156.1342046,
+                "y": 233.236959,
+                "z": 93.1846
+            },
+            "id": "Intel_Points/intel_09/Duffelbag_09"
+        },
+        {
+            "name": "WorldIcon_09",
+            "type": "WorldIcon",
+            "ObjId": 491,
+            "IconStringKey": "Intel",
+            "iconImagePicker": "Flag",
+            "metadata/_custom_type_script": "uid://ca8eoi4p66qwe",
+            "metadata/WorldIconNumber": 9,
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 17.194,
+                "y": 232.13401,
+                "z": 90.3942
+            },
+            "id": "Intel_Points/intel_09/WorldIcon_09"
+        }
+    ],
+    "Static": [
+        {
+            "name": "MP_Eastwood_Terrain",
+            "type": "MP_Eastwood_Terrain",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "id": "Static/MP_Eastwood_Terrain"
+        },
+        {
+            "name": "MP_Eastwood_Assets",
+            "metadata/_edit_lock_": true,
+            "type": "MP_Eastwood_Assets",
+            "right": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "up": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "front": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "position": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "id": "Static/MP_Eastwood_Assets"
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree:*)",
+      "Bash(npm run build:*)",
+      "Bash(cat:*)",
+      "Bash(powershell -Command \"Get-Content ''c:\\\\Users\\\\TAL\\\\Downloads\\\\1_squad_against_army_of_ai_experience.json'' | Select-Object -Skip 85 -First 200\")",
+      "Bash(npx tsc:*)",
+      "Bash(powershell -Command \"Get-ChildItem ''c:\\\\BF6_MODS\\\\Test'' -Directory | Select-Object Name\")",
+      "Bash(powershell -Command \"Test-Path ''c:\\\\BF6_MODS\\\\Test\\\\src\\\\scenes\\\\GolfCourse.spatial.json''\")",
+      "Bash(npm run dev:*)",
+      "Bash(python -c:*)",
+      "Bash(powershell -Command:*)",
+      "Bash(node -e:*)"
+    ]
+  }
+}
